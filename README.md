@@ -1,4 +1,4 @@
-# Mikasa Recipe Hub
+#Recipe Explorer
 
 Recipe Explorer is a Flutter university project for discovering recipes from TheMealDB. Browse categories or search by meal name, open a recipe for ingredients and cooking instructions, and save meals to revisit later. The app uses a green Material 3 theme.
 
